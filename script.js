@@ -75,3 +75,6 @@ function getWordCount(sentence) {
 
   return count;
 }
+
+const wordCount = getWordCount("Hello everyone, it's me, Bobby");
+console.log(`Word Count: ${wordCount}`);
